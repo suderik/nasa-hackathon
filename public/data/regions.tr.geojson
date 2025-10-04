@@ -1,0 +1,51 @@
+{
+  "type": "FeatureCollection",
+  "name": "regions_tr_demo",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TR-34",
+        "name_tr": "İstanbul",
+        "hava_kirliligi": 72,
+        "nufus_yogunlugu": 89,
+        "afet_riski": 58,
+        "su_kaynaklarina_yakinlik": 65
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[28.1,41.5],[29.5,41.5],[29.5,40.7],[28.1,40.7],[28.1,41.5]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TR-06",
+        "name_tr": "Ankara",
+        "hava_kirliligi": 55,
+        "nufus_yogunlugu": 63,
+        "afet_riski": 42,
+        "su_kaynaklarina_yakinlik": 38
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[32.3,40.2],[33.4,40.2],[33.4,39.4],[32.3,39.4],[32.3,40.2]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TR-35",
+        "name_tr": "İzmir",
+        "hava_kirliligi": 48,
+        "nufus_yogunlugu": 70,
+        "afet_riski": 61,
+        "su_kaynaklarina_yakinlik": 72
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[26.0,38.8],[27.4,38.8],[27.4,38.1],[26.0,38.1],[26.0,38.8]]]
+      }
+    }
+  ]
+}
