@@ -10,9 +10,10 @@ const inter = Inter({
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="tr" className="dark">
-      <body className={`${inter.className} min-h-screen`}>
-        <div className="page-grid">{children}</div>
+    <html lang="tr">
+      <body className="min-h-screen overflow-x-hidden">
+        <div className="bg-grid" />
+        <div className="app-root">{children}</div>
       </body>
     </html>
   );

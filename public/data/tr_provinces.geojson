@@ -1,0 +1,14 @@
+{ "type":"FeatureCollection", "features":[
+  {
+    "type":"Feature",
+    "properties":{
+      "id":"34",
+      "name_tr":"İstanbul",
+      "hava_kirliligi":62,
+      "nufus_yogunlugu":95,
+      "afet_riski":58,
+      "su_kaynaklarina_yakinlik":40
+    },
+    "geometry":{"type":"Polygon","coordinates":[[[28.2,41.5],[29.9,41.5],[29.9,40.7],[28.2,40.7],[28.2,41.5]]]}
+  }
+] }

@@ -1,0 +1,15 @@
+{ "type":"FeatureCollection", "features":[
+  {
+    "type":"Feature",
+    "properties":{
+      "id":"34-1",
+      "parent_id":"34",
+      "name_tr":"Kadıköy",
+      "hava_kirliligi":55,
+      "nufus_yogunlugu":88,
+      "afet_riski":52,
+      "su_kaynaklarina_yakinlik":50
+    },
+    "geometry":{"type":"Polygon","coordinates":[[[29.0,40.99],[29.15,40.99],[29.15,40.95],[29.0,40.95],[29.0,40.99]]]}
+  }
+] }

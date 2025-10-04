@@ -4,7 +4,6 @@ export default function Hero() {
   return (
     <section className="hero-wrap">
       <div className="hero-inner glass">
-        <div className="hero-badge">New</div>
         <h1 className="hero-title text-center">
           Sağlıklı Şehirler ve Yerleşimler İçin Veri Odaklı Çözümler
         </h1>
